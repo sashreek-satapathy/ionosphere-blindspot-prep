@@ -10,7 +10,24 @@
 ## Progress
 
 <!-- PROGRESS:START -->
-_Progress is generated automatically from issues and milestones. Run the **Progress** workflow once after setup to fill this section._
+![progress](https://img.shields.io/badge/progress-0%25-red)
+
+**Overall:** `░░░░░░░░░░░░░░░░░░░░` **0%** — 0 of 0 tasks done
+
+| Milestone | Progress | Done |
+|---|---|---|
+
+| Owner | Progress | Done | Open tasks |
+|---|---|---|---|
+| Sashreek | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Asashreek) |
+| Logan | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Alogan) |
+| Prithwijit | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Aprithwijit) |
+| Rudra | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Arudra) |
+
+| Epic | Status |
+|---|---|
+| ⬜ [#1 EPIC · Setup & coordination](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/1) | 0/0 |
+| ⬜ [#2 EPIC · Science brief (Sashreek)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/2) | 0/0 |
 <!-- PROGRESS:END -->
 
 ---
