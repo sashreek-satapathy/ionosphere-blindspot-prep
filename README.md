@@ -12,17 +12,19 @@
 <!-- PROGRESS:START -->
 ![progress](https://img.shields.io/badge/progress-0%25-red)
 
-**Overall:** `░░░░░░░░░░░░░░░░░░░░` **0%** — 0 of 2 tasks done
+**Overall:** `░░░░░░░░░░░░░░░░░░░░` **0%** — 0 of 7 tasks done
 
 | Milestone | Progress | Done |
 |---|---|---|
-| [P1 · Setup & access](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/1) | `░░░░░░░░░░░░` 0% | 0/2 |
+| [P1 · Setup & access](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/1) | `░░░░░░░░░░░░` 0% | 0/3 |
+| [P2 · Specs & research](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/2) | `░░░░░░░░░░░░` 0% | 0/2 |
+| [P3 · Kickoff ready](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/3) | `░░░░░░░░░░░░` 0% | 0/2 |
 
 | Owner | Progress | Done | Open tasks |
 |---|---|---|---|
-| Sashreek | `░░░░░░░░░░░░` 0% | 0/2 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Asashreek) |
+| Sashreek | `░░░░░░░░░░░░` 0% | 0/7 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Asashreek) |
 | Logan | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Alogan) |
-| Prithwijit | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Aprithwijit) |
+| Prithwijit | `░░░░░░░░░░░░` 0% | 0/1 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Aprithwijit) |
 | Rudra | `░░░░░░░░░░░░` 0% | 0/0 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Arudra) |
 
 | Epic | Status |
