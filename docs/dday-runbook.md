@@ -19,12 +19,12 @@ Logan's times below assume **US Eastern (UTC−5)**; subtract 1 h for Central, 2
 
 ## Sleep rota (at least two people online at all times)
 
-| Member | Sleeps (H) | Local time | Online with |
-|---|---|---|---|
-| Rudra | H2–H7 | IST 01:30–06:30 | — |
-| Sashreek | H3–H8 | IST 02:30–07:30 | — |
-| Prithwijit | H7–H12 | BST 07:00–12:00 | — |
-| Logan | H11–H17 | ET 00:00–06:00 | — |
+| Member | Sleeps (H) | Local time |
+|---|---|---|
+| Rudra | H2–H7 | IST 01:30–06:30 |
+| Sashreek | H3–H8 | IST 02:30–07:30 |
+| Prithwijit | H7–H12 | BST 07:00–12:00 |
+| Logan | H11–H17 | ET 00:00–06:00 |
 
 | Window | Awake |
 |---|---|
@@ -40,6 +40,7 @@ Logan's times below assume **US Eastern (UTC−5)**; subtract 1 h for Central, 2
 **Logan's hand-off at H11** (written in the build repo issue before he sleeps): optimizer pushed and working, a short note on how to run it, the baseline spec, known issues.
 
 ## Plan
+
 | Hours | Milestone | Sashreek | Logan | Prithwijit | Rudra | Exit criterion |
 |---|---|---|---|---|---|---|
 | 0–1 | **H0 Kickoff** | Science fit of phrase; call decision | Method fit | Run `create_build_repo.sh`; skeleton | Streamlit shell | One-sentence problem; fresh repo exists |
