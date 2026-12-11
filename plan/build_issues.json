@@ -1,87 +1,551 @@
 {
   "milestones": [
-    {"key": "H0",  "title": "H0 · Kickoff & freeze problem",   "due_on": "2026-12-12T19:00:00Z", "description": "Phrase read, problem frozen, fresh repo live."},
-    {"key": "H1",  "title": "H1 · Feasibility gate",           "due_on": "2026-12-12T20:00:00Z", "description": "Dataset, observable, region, window decided. Go / no-go."},
-    {"key": "H2",  "title": "H2 · Data pipeline & first map",  "due_on": "2026-12-12T22:00:00Z", "description": "Station map and first field visualization."},
-    {"key": "H4",  "title": "H4 · Reconstruction",             "due_on": "2026-12-13T00:00:00Z", "description": "IDW + GPR run end-to-end."},
-    {"key": "H6",  "title": "H6 · Uncertainty & blind spots",  "due_on": "2026-12-13T02:00:00Z", "description": "Estimate / coverage / uncertainty / blind-spot layers."},
-    {"key": "H8",  "title": "H8 · Masking experiment",         "due_on": "2026-12-13T04:00:00Z", "description": "Reproducible sparse-observation experiment."},
-    {"key": "H10", "title": "H10 · Placement optimizer",       "due_on": "2026-12-13T06:00:00Z", "description": "Optimizer recommends k sites."},
-    {"key": "H12", "title": "H12 · Baselines & evaluation",    "due_on": "2026-12-13T08:00:00Z", "description": "Optimizer vs baselines on withheld data."},
-    {"key": "H14", "title": "H14 · Scientific audit",          "due_on": "2026-12-13T10:00:00Z", "description": "Leakage, calibration, physics, failure cases."},
-    {"key": "H16", "title": "H16 · Polish core flow",          "due_on": "2026-12-13T12:00:00Z", "description": "Judge can run everything from a clean start."},
-    {"key": "H18", "title": "H18 · README & reproducibility",  "due_on": "2026-12-13T14:00:00Z", "description": "README, pinned deps, one command."},
-    {"key": "H20", "title": "H20 · Demo & Q&A",                "due_on": "2026-12-13T16:00:00Z", "description": "Script, recording, rehearsal."},
-    {"key": "H22", "title": "H22 · Freeze & submit",           "due_on": "2026-12-13T17:45:00Z", "description": "Release candidate and confirmed submission before 18:00 UTC."}
+    {
+      "key": "H0",
+      "title": "H0 · Kickoff & freeze problem",
+      "due_on": "2026-12-12T19:00:00Z",
+      "description": "Phrase read, problem frozen, fresh repo live."
+    },
+    {
+      "key": "H1",
+      "title": "H1 · Feasibility gate",
+      "due_on": "2026-12-12T20:00:00Z",
+      "description": "Dataset, observable, region, window decided. Go / no-go."
+    },
+    {
+      "key": "H2",
+      "title": "H2 · Data pipeline & first map",
+      "due_on": "2026-12-12T22:00:00Z",
+      "description": "Station map and first field visualization."
+    },
+    {
+      "key": "H4",
+      "title": "H4 · Reconstruction",
+      "due_on": "2026-12-13T00:00:00Z",
+      "description": "IDW + GPR run end-to-end."
+    },
+    {
+      "key": "H6",
+      "title": "H6 · Uncertainty & blind spots",
+      "due_on": "2026-12-13T02:00:00Z",
+      "description": "Estimate / coverage / uncertainty / blind-spot layers."
+    },
+    {
+      "key": "H8",
+      "title": "H8 · Masking experiment",
+      "due_on": "2026-12-13T04:00:00Z",
+      "description": "Reproducible sparse-observation experiment."
+    },
+    {
+      "key": "H10",
+      "title": "H10 · Placement optimizer",
+      "due_on": "2026-12-13T06:00:00Z",
+      "description": "Optimizer recommends k sites."
+    },
+    {
+      "key": "H12",
+      "title": "H12 · Baselines & evaluation",
+      "due_on": "2026-12-13T08:00:00Z",
+      "description": "Optimizer vs baselines on withheld data."
+    },
+    {
+      "key": "H14",
+      "title": "H14 · Scientific audit",
+      "due_on": "2026-12-13T10:00:00Z",
+      "description": "Leakage, calibration, physics, failure cases."
+    },
+    {
+      "key": "H16",
+      "title": "H16 · Polish core flow",
+      "due_on": "2026-12-13T12:00:00Z",
+      "description": "Judge can run everything from a clean start."
+    },
+    {
+      "key": "H18",
+      "title": "H18 · README & reproducibility",
+      "due_on": "2026-12-13T14:00:00Z",
+      "description": "README, pinned deps, one command."
+    },
+    {
+      "key": "H20",
+      "title": "H20 · Demo & Q&A",
+      "due_on": "2026-12-13T16:00:00Z",
+      "description": "Script, recording, rehearsal."
+    },
+    {
+      "key": "H22",
+      "title": "H22 · Freeze & submit",
+      "due_on": "2026-12-13T17:45:00Z",
+      "description": "Release candidate and confirmed submission before 18:00 UTC."
+    }
   ],
   "epics": [
-    {"key": "scidata",  "title": "EPIC · Science & data decision", "milestone": "H1",  "labels": ["owner:sashreek", "area:science", "area:data"], "body": "Frozen region, observable, time window and data provenance."},
-    {"key": "model",    "title": "EPIC · Model & uncertainty",     "milestone": "H6",  "labels": ["owner:logan", "owner:sashreek", "area:method"], "body": "Reconstruction, uncertainty and blind-spot score."},
-    {"key": "opt",      "title": "EPIC · Optimizer & benchmark",   "milestone": "H12", "labels": ["owner:logan", "area:method"], "body": "Greedy selection and baseline comparison on withheld data."},
-    {"key": "platform", "title": "EPIC · Platform & integration",  "milestone": "H18", "labels": ["owner:prithwijit", "area:platform"], "body": "Data pipeline, contracts, experiment runner, reproducibility."},
-    {"key": "ui",       "title": "EPIC · Streamlit app",           "milestone": "H16", "labels": ["owner:rudra", "area:ui"], "body": "Maps, layers, controls, charts and states."},
-    {"key": "claims",   "title": "EPIC · Validation & claims",     "milestone": "H14", "labels": ["owner:sashreek", "owner:logan", "area:science"], "body": "Metrics, limitations and related-work honesty."},
-    {"key": "submit",   "title": "EPIC · Demo & submission",       "milestone": "H22", "labels": ["owner:prithwijit", "area:demo"], "body": "Stable demo, clean repo, README, 2–3 min video, submission."}
+    {
+      "key": "scidata",
+      "title": "EPIC · Science & data decision",
+      "milestone": "H1",
+      "labels": [
+        "owner:sashreek",
+        "area:science",
+        "area:data"
+      ],
+      "body": "Frozen region, observable, time window and data provenance."
+    },
+    {
+      "key": "model",
+      "title": "EPIC · Model & uncertainty",
+      "milestone": "H6",
+      "labels": [
+        "owner:logan",
+        "owner:sashreek",
+        "area:method"
+      ],
+      "body": "Reconstruction, uncertainty and blind-spot score."
+    },
+    {
+      "key": "opt",
+      "title": "EPIC · Optimizer & benchmark",
+      "milestone": "H12",
+      "labels": [
+        "owner:logan",
+        "area:method"
+      ],
+      "body": "Greedy selection and baseline comparison on withheld data."
+    },
+    {
+      "key": "platform",
+      "title": "EPIC · Platform & integration",
+      "milestone": "H18",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform"
+      ],
+      "body": "Data pipeline, contracts, experiment runner, reproducibility."
+    },
+    {
+      "key": "ui",
+      "title": "EPIC · Streamlit app",
+      "milestone": "H16",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Maps, layers, controls, charts and states."
+    },
+    {
+      "key": "claims",
+      "title": "EPIC · Validation & claims",
+      "milestone": "H14",
+      "labels": [
+        "owner:sashreek",
+        "owner:logan",
+        "area:science"
+      ],
+      "body": "Metrics, limitations and related-work honesty."
+    },
+    {
+      "key": "submit",
+      "title": "EPIC · Demo & submission",
+      "milestone": "H22",
+      "labels": [
+        "owner:prithwijit",
+        "area:demo"
+      ],
+      "body": "Stable demo, clean repo, README, 2–3 min video, submission."
+    }
   ],
   "issues": [
-    {"epic": "scidata", "milestone": "H0", "title": "Read the kickoff phrase and freeze the one-sentence problem", "labels": ["owner:all", "area:coordination", "phrase-dependent", "priority:high"],
-     "body": "Follow the 15-minute protocol. Write the problem, user and build target here and in the README.\n\n### Done when\n- [ ] Phrase quoted in README\n- [ ] One-sentence problem written\n- [ ] Connection to the phrase explained in one paragraph"},
-    {"epic": "platform", "milestone": "H0", "title": "Module skeleton, requirements and .gitignore", "labels": ["owner:prithwijit", "area:platform", "priority:high"],
-     "body": "Create `data.py`, `preprocessing.py`, `model.py`, `placement.py`, `evaluation.py`, `run_experiment.py`, `app.py` with the agreed interfaces. Pin requirements."},
-    {"epic": "ui", "milestone": "H0", "title": "Streamlit app shell", "labels": ["owner:rudra", "area:ui"],
-     "body": "Sidebar controls and tabs from the wireframe, with placeholder data."},
-
-    {"epic": "scidata", "milestone": "H1", "title": "Feasibility gate: dataset, observable, region, window", "labels": ["owner:sashreek", "area:data", "priority:high"],
-     "body": "Go / no-go by hour 2. If there is no valid real dataset, switch to a public gridded product or the labelled synthetic benchmark. Log the decision in the README."},
-    {"epic": "scidata", "milestone": "H1", "title": "Inspect fields, units and missingness", "labels": ["owner:logan", "area:data"],
-     "body": "Report the fields, units, cadence and missing fraction of the chosen data."},
-    {"epic": "platform", "milestone": "H1", "title": "Ingestion to the normalized observations table", "labels": ["owner:prithwijit", "area:data", "priority:high"],
-     "body": "Columns: station_id, lat, lon, timestamp, observable, value, quality_flag, source. Load one sample end to end."},
-
-    {"epic": "platform", "milestone": "H2", "title": "QA, coverage mask and stable data interface", "labels": ["owner:prithwijit", "area:data"],
-     "body": "Coordinate/unit checks, quality flags, coverage mask, clear error messages."},
-    {"epic": "model", "milestone": "H2", "title": "Grid definition and first baseline field", "labels": ["owner:logan", "area:method"],
-     "body": "Grid from the method spec; first IDW field on it."},
-    {"epic": "ui", "milestone": "H2", "title": "Station map with region box and magnetic equator", "labels": ["owner:rudra", "area:ui", "area:data"],
-     "body": "Stations, region bounds, magnetic equator line, first field heatmap."},
-    {"epic": "claims", "milestone": "H2", "title": "Physical sanity check of the input data", "labels": ["owner:sashreek", "area:science"],
-     "body": "Values in plausible ranges? Coordinates and time zones correct? Flag anything odd."},
-
-    {"epic": "model", "milestone": "H4", "title": "IDW baseline reconstruction", "labels": ["owner:logan", "area:method", "priority:high"], "body": "Implements the Reconstructor interface."},
-    {"epic": "model", "milestone": "H4", "title": "GPR reconstruction with predictive mean and std", "labels": ["owner:logan", "area:method", "priority:high"], "body": "scikit-learn GaussianProcessRegressor; kernel bounds from the science brief."},
-    {"epic": "platform", "milestone": "H4", "title": "First complete end-to-end run", "labels": ["owner:prithwijit", "area:platform"], "body": "Ingest → grid → reconstruct → save output, from one command."},
-    {"epic": "ui", "milestone": "H4", "title": "Connect model output to the map layers", "labels": ["owner:rudra", "area:ui"], "body": "Reconstructed field drawn from real model output."},
-
-    {"epic": "model", "milestone": "H6", "title": "Uncertainty grid and blind-spot score", "labels": ["owner:logan", "area:method"], "body": "Predictive std grid + blind-spot score as defined in the spec."},
-    {"epic": "ui", "milestone": "H6", "title": "Layer toggles and legends", "labels": ["owner:rudra", "area:ui"], "body": "Estimate / uncertainty / coverage / blind-spot toggles with units in the legends."},
-    {"epic": "claims", "milestone": "H6", "title": "Interpret the uncertainty map physically", "labels": ["owner:sashreek", "area:science"], "body": "Do high-uncertainty regions make physical sense? Write 3–5 sentences for the README."},
-
-    {"epic": "opt", "milestone": "H8", "title": "Station masking and spatial holdout splits", "labels": ["owner:logan", "area:method", "priority:high"], "body": "Observed / tuning / final-test, spatially blocked; removal levels and seeds."},
-    {"epic": "platform", "milestone": "H8", "title": "Experiment runner with config and saved results", "labels": ["owner:prithwijit", "area:platform", "priority:high"], "body": "`python run_experiment.py --config ...` writes results/<run_id>/."},
-    {"epic": "ui", "milestone": "H8", "title": "Station-mask controls in the app", "labels": ["owner:rudra", "area:ui"], "body": "Slider for % removed and/or station multiselect; map updates."},
-
-    {"epic": "opt", "milestone": "H10", "title": "Greedy variance-reduction placement", "labels": ["owner:logan", "area:method", "priority:high"], "body": "Returns an ordered list of k candidate sites; never uses the final-test set."},
-    {"epic": "ui", "milestone": "H10", "title": "Show suggested sites on the map", "labels": ["owner:rudra", "area:ui"], "body": "Numbered star markers in selection order; budget k control."},
-    {"epic": "claims", "milestone": "H10", "title": "Sanity-check suggested sites geographically", "labels": ["owner:sashreek", "area:science"], "body": "Are suggested sites physically sensible (land, near EIA crests)? Add candidate constraints if needed."},
-
-    {"epic": "opt", "milestone": "H12", "title": "Random and uniform / farthest-point baselines", "labels": ["owner:logan", "area:method", "priority:high"], "body": "Random over ≥ 20 seeds; uniform/farthest-point; no-add."},
-    {"epic": "opt", "milestone": "H12", "title": "Benchmark: MAE, RMSE and calibration for every policy", "labels": ["owner:logan", "owner:prithwijit", "area:method"], "body": "Table + plot across removal levels and seeds. Record all settings."},
-    {"epic": "ui", "milestone": "H12", "title": "Benchmark panel and scorecard", "labels": ["owner:rudra", "area:ui"], "body": "Bar/box plot per policy and the before/after scorecard."},
-
-    {"epic": "claims", "milestone": "H14", "title": "Audit leakage, calibration and failure cases", "labels": ["owner:logan", "owner:sashreek", "area:method"], "body": "Confirm no final-test leakage; report where the optimizer fails."},
-    {"epic": "claims", "milestone": "H14", "title": "Write limitations and related-work section", "labels": ["owner:sashreek", "area:docs"], "body": "From the prep novelty log: ITMAP, JPL GIM/GAIM, IGS, USU-GAIM, WBMOD. State the narrow gap."},
-    {"epic": "platform", "milestone": "H14", "title": "Robustness checks and run logs", "labels": ["owner:prithwijit", "area:platform"], "body": "Different seeds and removal levels run without errors; logs kept."},
-
-    {"epic": "platform", "milestone": "H16", "title": "Stabilize backend for a clean-start run", "labels": ["owner:prithwijit", "area:platform", "priority:high"], "body": "Fresh clone → install → run → app works."},
-    {"epic": "ui", "milestone": "H16", "title": "Polish layout, labels, loading and error states, banners", "labels": ["owner:rudra", "area:ui"], "body": "Research-prototype banner; synthetic-data banner if relevant."},
-
-    {"epic": "submit", "milestone": "H18", "title": "README: setup, provenance, methods, results, limits, AI use, declaration", "labels": ["owner:prithwijit", "owner:all", "area:docs", "priority:high"], "body": "Every section of the README template filled with real content. Results only from real runs."},
-    {"epic": "platform", "milestone": "H18", "title": "Pin dependencies and test a clean clone", "labels": ["owner:prithwijit", "area:platform"], "body": "requirements.txt pinned; clean-clone test on a second laptop."},
-
-    {"epic": "submit", "milestone": "H20", "title": "Record the 2–3 minute demo video", "labels": ["owner:prithwijit", "owner:rudra", "area:demo", "priority:high"], "body": "Follow the demo script; must show it working and say who else works on the problem."},
-    {"epic": "submit", "milestone": "H20", "title": "Adversarial Q&A rehearsal", "labels": ["owner:all", "area:demo"], "body": "Each member answers their judging questions."},
-
-    {"epic": "submit", "milestone": "H22", "title": "Final rerun, claims check and release tag", "labels": ["owner:all", "area:demo", "priority:high"], "body": "Rerun the benchmark, check every number in README and video against results/, tag v1.0."},
-    {"epic": "submit", "milestone": "H22", "title": "Submit the form and confirm receipt", "labels": ["owner:prithwijit", "area:demo", "priority:high"], "body": "Public repo link + video link + AI-tools disclosure. Everyone confirms before 18:00 UTC Sun 13 Dec."}
+    {
+      "epic": "scidata",
+      "milestone": "H0",
+      "title": "Read the kickoff phrase and freeze the one-sentence problem",
+      "labels": [
+        "owner:all",
+        "area:coordination",
+        "phrase-dependent",
+        "priority:high"
+      ],
+      "body": "Follow the 15-minute protocol. Write the problem, user and build target here and in the README.\n\n### Done when\n- [ ] Phrase quoted in README\n- [ ] One-sentence problem written\n- [ ] Connection to the phrase explained in one paragraph"
+    },
+    {
+      "epic": "platform",
+      "milestone": "H0",
+      "title": "Module skeleton, requirements and .gitignore",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform",
+        "priority:high"
+      ],
+      "body": "Create `data.py`, `preprocessing.py`, `model.py`, `placement.py`, `evaluation.py`, `run_experiment.py`, `app.py` with the agreed interfaces. Pin requirements."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H0",
+      "title": "Streamlit app shell",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Sidebar controls and tabs from the wireframe, with placeholder data."
+    },
+    {
+      "epic": "scidata",
+      "milestone": "H1",
+      "title": "Feasibility gate: dataset, observable, region, window",
+      "labels": [
+        "owner:sashreek",
+        "area:data",
+        "priority:high"
+      ],
+      "body": "Go / no-go by hour 2. If there is no valid real dataset, switch to a public gridded product or the labelled synthetic benchmark. Log the decision in the README."
+    },
+    {
+      "epic": "scidata",
+      "milestone": "H1",
+      "title": "Inspect fields, units and missingness",
+      "labels": [
+        "owner:logan",
+        "area:data"
+      ],
+      "body": "Report the fields, units, cadence and missing fraction of the chosen data."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H1",
+      "title": "Ingestion to the normalized observations table",
+      "labels": [
+        "owner:prithwijit",
+        "area:data",
+        "priority:high"
+      ],
+      "body": "Columns: station_id, lat, lon, timestamp, observable, value, quality_flag, source. Load one sample end to end."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H2",
+      "title": "QA, coverage mask and stable data interface",
+      "labels": [
+        "owner:prithwijit",
+        "area:data"
+      ],
+      "body": "Coordinate/unit checks, quality flags, coverage mask, clear error messages."
+    },
+    {
+      "epic": "model",
+      "milestone": "H2",
+      "title": "Grid definition and first baseline field",
+      "labels": [
+        "owner:logan",
+        "area:method"
+      ],
+      "body": "Grid from the method spec; first IDW field on it."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H2",
+      "title": "Station map with region box and magnetic equator",
+      "labels": [
+        "owner:rudra",
+        "area:ui",
+        "area:data"
+      ],
+      "body": "Stations, region bounds, magnetic equator line, first field heatmap."
+    },
+    {
+      "epic": "claims",
+      "milestone": "H2",
+      "title": "Physical sanity check of the input data",
+      "labels": [
+        "owner:sashreek",
+        "area:science"
+      ],
+      "body": "Values in plausible ranges? Coordinates and time zones correct? Flag anything odd."
+    },
+    {
+      "epic": "model",
+      "milestone": "H4",
+      "title": "IDW baseline reconstruction",
+      "labels": [
+        "owner:logan",
+        "area:method",
+        "priority:high"
+      ],
+      "body": "Implements the Reconstructor interface."
+    },
+    {
+      "epic": "model",
+      "milestone": "H4",
+      "title": "GPR reconstruction with predictive mean and std",
+      "labels": [
+        "owner:logan",
+        "area:method",
+        "priority:high"
+      ],
+      "body": "scikit-learn GaussianProcessRegressor; kernel bounds from the science brief."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H4",
+      "title": "First complete end-to-end run",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform"
+      ],
+      "body": "Ingest → grid → reconstruct → save output, from one command."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H4",
+      "title": "Connect model output to the map layers",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Reconstructed field drawn from real model output."
+    },
+    {
+      "epic": "model",
+      "milestone": "H6",
+      "title": "Uncertainty grid and blind-spot score",
+      "labels": [
+        "owner:logan",
+        "area:method"
+      ],
+      "body": "Predictive std grid + blind-spot score as defined in the spec."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H6",
+      "title": "Layer toggles and legends",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Estimate / uncertainty / coverage / blind-spot toggles with units in the legends."
+    },
+    {
+      "epic": "claims",
+      "milestone": "H6",
+      "title": "Interpret the uncertainty map physically",
+      "labels": [
+        "owner:sashreek",
+        "area:science"
+      ],
+      "body": "Do high-uncertainty regions make physical sense? Write 3–5 sentences for the README."
+    },
+    {
+      "epic": "opt",
+      "milestone": "H8",
+      "title": "Station masking and spatial holdout splits",
+      "labels": [
+        "owner:logan",
+        "area:method",
+        "priority:high"
+      ],
+      "body": "Observed / tuning / final-test, spatially blocked; removal levels and seeds."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H8",
+      "title": "Experiment runner with config and saved results",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform",
+        "priority:high"
+      ],
+      "body": "`python run_experiment.py --config ...` writes results/<run_id>/."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H8",
+      "title": "Station-mask controls in the app",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Slider for % removed and/or station multiselect; map updates."
+    },
+    {
+      "epic": "opt",
+      "milestone": "H10",
+      "title": "Greedy variance-reduction placement",
+      "labels": [
+        "owner:logan",
+        "area:method",
+        "priority:high"
+      ],
+      "body": "Returns an ordered list of k candidate sites; never uses the final-test set.\n\n**Before Logan sleeps (H11):** comment here with how to run it, the baseline spec and known issues."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H10",
+      "title": "Show suggested sites on the map",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Numbered star markers in selection order; budget k control."
+    },
+    {
+      "epic": "claims",
+      "milestone": "H10",
+      "title": "Sanity-check suggested sites geographically",
+      "labels": [
+        "owner:sashreek",
+        "area:science"
+      ],
+      "body": "Are suggested sites physically sensible (land, near EIA crests)? Add candidate constraints if needed."
+    },
+    {
+      "epic": "opt",
+      "milestone": "H12",
+      "title": "Random and uniform / farthest-point baselines",
+      "labels": [
+        "owner:sashreek",
+        "owner:rudra",
+        "area:method",
+        "priority:high"
+      ],
+      "body": "Random over ≥ 20 seeds; uniform/farthest-point; no-add. Implemented from Logan's spec while he sleeps (H11–H17); Logan reviews at H17."
+    },
+    {
+      "epic": "opt",
+      "milestone": "H12",
+      "title": "Benchmark: MAE, RMSE and calibration for every policy",
+      "labels": [
+        "owner:prithwijit",
+        "owner:sashreek",
+        "area:method"
+      ],
+      "body": "Table + plot across removal levels and seeds. Record all settings. Logan reviews at H17."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H12",
+      "title": "Benchmark panel and scorecard",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Bar/box plot per policy and the before/after scorecard."
+    },
+    {
+      "epic": "claims",
+      "milestone": "H16",
+      "title": "Audit leakage, calibration and failure cases",
+      "labels": [
+        "owner:logan",
+        "owner:sashreek",
+        "area:method"
+      ],
+      "body": "Confirm no final-test leakage; report where the optimizer fails. Logan does this when he is back at H17."
+    },
+    {
+      "epic": "claims",
+      "milestone": "H14",
+      "title": "Write limitations and related-work section",
+      "labels": [
+        "owner:sashreek",
+        "area:docs"
+      ],
+      "body": "From the prep novelty log: ITMAP, JPL GIM/GAIM, IGS, USU-GAIM, WBMOD. State the narrow gap."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H14",
+      "title": "Robustness checks and run logs",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform"
+      ],
+      "body": "Different seeds and removal levels run without errors; logs kept."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H16",
+      "title": "Stabilize backend for a clean-start run",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform",
+        "priority:high"
+      ],
+      "body": "Fresh clone → install → run → app works."
+    },
+    {
+      "epic": "ui",
+      "milestone": "H16",
+      "title": "Polish layout, labels, loading and error states, banners",
+      "labels": [
+        "owner:rudra",
+        "area:ui"
+      ],
+      "body": "Research-prototype banner; synthetic-data banner if relevant."
+    },
+    {
+      "epic": "submit",
+      "milestone": "H18",
+      "title": "README: setup, provenance, methods, results, limits, AI use, declaration",
+      "labels": [
+        "owner:prithwijit",
+        "owner:all",
+        "area:docs",
+        "priority:high"
+      ],
+      "body": "Every section of the README template filled with real content. Results only from real runs."
+    },
+    {
+      "epic": "platform",
+      "milestone": "H18",
+      "title": "Pin dependencies and test a clean clone",
+      "labels": [
+        "owner:prithwijit",
+        "area:platform"
+      ],
+      "body": "requirements.txt pinned; clean-clone test on a second laptop."
+    },
+    {
+      "epic": "submit",
+      "milestone": "H20",
+      "title": "Record the 2–3 minute demo video",
+      "labels": [
+        "owner:prithwijit",
+        "owner:rudra",
+        "area:demo",
+        "priority:high"
+      ],
+      "body": "Follow the demo script; must show it working and say who else works on the problem."
+    },
+    {
+      "epic": "submit",
+      "milestone": "H20",
+      "title": "Adversarial Q&A rehearsal",
+      "labels": [
+        "owner:all",
+        "area:demo"
+      ],
+      "body": "Each member answers their judging questions."
+    },
+    {
+      "epic": "submit",
+      "milestone": "H22",
+      "title": "Final rerun, claims check and release tag",
+      "labels": [
+        "owner:all",
+        "area:demo",
+        "priority:high"
+      ],
+      "body": "Rerun the benchmark, check every number in README and video against results/, tag v1.0."
+    },
+    {
+      "epic": "submit",
+      "milestone": "H22",
+      "title": "Submit the form and confirm receipt",
+      "labels": [
+        "owner:prithwijit",
+        "area:demo",
+        "priority:high"
+      ],
+      "body": "Public repo link + video link + AI-tools disclosure. Everyone confirms before 18:00 UTC Sun 13 Dec."
+    }
   ]
 }

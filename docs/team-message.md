@@ -4,7 +4,7 @@ Hi all, the prep board is live (private repo). To get you on it, I need three th
 
 1. **Your GitHub username** so I can add you and assign your tasks.
 2. **Eligibility check:** please confirm you are aged 14–20 and have not started university (official rule).
-3. **Availability:** kickoff is Sun 13 Dec 00:00 Bangladesh time (Sat 23:30 India time), finishing 24 hours later. Tell me which hours you can't be online, so I can make the sleep rota.
+3. **Availability:** kickoff is Sat 12 Dec 23:30 India / Sun 13 Dec 00:00 Bangladesh / Sat 12 Dec 13:00 US Eastern, and we finish 24 hours later. I've drafted a sleep rota in `docs/dday-runbook.md`, so check your slot. **Logan:** which US time zone are you in? You'll carry the modelling while India and Bangladesh are at night (your afternoon/evening), then hand off to us at about midnight your time.
 
 Also please:
 - Join the event Discord (the kickoff phrase is announced there and by email).

@@ -87,9 +87,11 @@ scripts/create_build_repo.sh               # AT KICKOFF ONLY: fresh public build
 
 ## Key times
 
-| Event | AoE (UTC−12) | UTC | Bangladesh (UTC+6) | India (UTC+5:30) |
-|---|---|---|---|---|
-| Kickoff + phrase | Sat 12 Dec 06:00 | Sat 12 Dec 18:00 | Sun 13 Dec 00:00 | Sat 12 Dec 23:30 |
-| Submission close | Sun 13 Dec 06:00 | Sun 13 Dec 18:00 | Mon 14 Dec 00:00 | Sun 13 Dec 23:30 |
+| Event | AoE (UTC−12) | UTC | India — Sashreek, Rudra (UTC+5:30) | Bangladesh — Prithwijit (UTC+6) | USA Eastern — Logan (UTC−5) |
+|---|---|---|---|---|---|
+| Kickoff + phrase | Sat 12 Dec 06:00 | Sat 12 Dec 18:00 | Sat 12 Dec 23:30 | Sun 13 Dec 00:00 | Sat 12 Dec 13:00 |
+| Submission close | Sun 13 Dec 06:00 | Sun 13 Dec 18:00 | Sun 13 Dec 23:30 | Mon 14 Dec 00:00 | Sun 13 Dec 13:00 |
+
+US Central/Mountain/Pacific: 1/2/3 hours earlier than Eastern. Sleep rota: [`docs/dday-runbook.md`](docs/dday-runbook.md).
 
 Reconfirm the organizer's displayed times before kickoff.
