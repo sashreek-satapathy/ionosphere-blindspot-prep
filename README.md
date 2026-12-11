@@ -33,8 +33,8 @@
 | ⬜ [#2 EPIC · Science brief (Sashreek)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/2) | 0/5 |
 | ⬜ [#3 EPIC · Method spec (Logan)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/3) | 0/6 |
 | ⬜ [#4 EPIC · Architecture & data (Prithwijit)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/4) | 0/6 |
-| ⬜ [#5 EPIC · UI & geospatial (Rudra)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/5) | 0/0 |
-| ⬜ [#6 EPIC · Shared readiness (all)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/6) | 0/0 |
+| ⬜ [#5 EPIC · UI & geospatial (Rudra)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/5) | 0/4 |
+| ⬜ [#6 EPIC · Shared readiness (all)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/6) | 0/5 |
 <!-- PROGRESS:END -->
 
 ---
