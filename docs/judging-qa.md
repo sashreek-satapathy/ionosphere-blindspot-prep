@@ -6,7 +6,7 @@ Entries must answer, in this order: **Why does this matter? → Who else is work
 | Question | Our answer (refine before kickoff) | Speaker |
 |---|---|---|
 | Why does this matter? | Ionospheric disturbances affect GNSS propagation; uneven low-latitude coverage hides where maps are unconstrained. We make that visible and measurable for a specific region/event. | Sashreek |
-| Who else is working on it? | ITMAP, JPL GIM/GAIM, IGS products, USU-GAIM, WBMOD + papers in `novelty-log.md`. Our claim is narrower: a reproducible regional blind-spot + next-measurement benchmark. | Sashreek |
+| Who else is working on it? | Mapping: ITMAP, JPL GIM/GAIM, IGS, USU-GAIM, WBMOD, INPE TECMAP. Placement: Wang et al. 2022 (greedy station selection by information content) and Dashora et al. 2022 (receiver-network design for India). Our claim is narrower: an open holdout benchmark testing whether such placement beats simple baselines in the Brazilian sector. | Sashreek |
 | Why is 24 h enough? | One bounded data → map → uncertainty → placement experiment with a repeatable holdout benchmark. Not solving ionospheric physics. | Prithwijit |
 | Isn't this done by NASA/IGS? | They provide modelling, mapping and assessment; we don't replace them. | Sashreek |
 | Are you measuring scintillation? | No — TEC-related structure; ROTI is a proxy, not S4/σφ. | Sashreek |

@@ -57,7 +57,7 @@ VTEC is the total number of free electrons in a 1 m² column from the ground to 
 - **Optional stress test:** 10–11 May 2024 geomagnetic superstorm. Only if the quiet-day pipeline works first.
 
 ### Magnetic coordinates
-Draw the dip equator (inclination = 0) from IGRF for the chosen date at 350 km; the values above were computed with the `ppigrf` package (IGRF-14). For magnetic latitude of each cell use **apexpy** (Quasi-Dipole). Document both package versions. Note: geographic declination is about −21° over eastern Brazil and about −1° over India.
+Draw the dip equator (inclination = 0) from IGRF for the chosen date at 350 km; the values above were computed with the `ppigrf` package (IGRF-14). For the magnetic latitude of each cell use **dip latitude** from the same IGRF field, tan(dip lat) = ½·tan(inclination), or MODIP if needed. We do **not** use apexpy: it fails to install on macOS (tested 12 Dec with Python 3.11 and 3.15). Document the `ppigrf` version. Note: geographic declination is about −21° over eastern Brazil and about −1° over India.
 
 ---
 

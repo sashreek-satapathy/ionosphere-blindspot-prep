@@ -5,6 +5,8 @@ Newest first. One row per frozen decision.
 | Date (UTC) | Decision | Options considered | Why | Owner |
 |---|---|---|---|---|
 | 2026-12-11 | Prep in a private repo; build in a fresh public repo after kickoff | Build everything early and declare it | Rules: only work done during the event is scored; hidden old code disqualifies | Sashreek |
+| 2026-12-12 | Python 3.11; no apexpy (dip latitude from IGRF via ppigrf instead) | apexpy, ppigrf | apexpy fails to build on macOS with 3.11 and 3.15 | Sashreek |
+| 2026-12-12 | Cite Wang 2022 and Dashora 2022; claim only the holdout benchmark | broader novelty claim | Both papers found in novelty search | Sashreek |
 | 2026-12-11 | Event window: 27 Dec 2024 (backup 28 Dec); slices 17:00 UTC and 00:00 UTC next day | 9 quiet days in Dec 2024 | Max Kp 1.3 after the month's quietest day; F10.7 ~258 (strong EIA); December = Brazilian bubble season | Sashreek |
 | 2026-12-11 (proposed) | Region: Brazilian/South American sector for the benchmark; Indian sector as illustration only | Indian, SE Asian, Brazilian, East African sectors | Dense public network allows a real holdout test; straddles dip equator and southern EIA crest; Dec is plasma-bubble season | Sashreek |
 | 2026-12-11 (proposed) | Observable: VTEC from Madrigal 1°×1° 5-min binned TEC; ROTI optional | VTEC, ROTI | Binned (not interpolated) product gives an honest observability mask; no RINEX processing needed | Sashreek |

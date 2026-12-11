@@ -72,6 +72,7 @@
 | [`docs/phrase-adaptation.md`](docs/phrase-adaptation.md) | How we connect the kickoff phrase in the first hour |
 | [`docs/dday-runbook.md`](docs/dday-runbook.md) | Hour-by-hour plan for the 24 hours |
 | [`docs/decision-log.md`](docs/decision-log.md) | Every frozen decision, with date and owner |
+| [`docs/sashreek-plan.md`](docs/sashreek-plan.md) | Sashreek's timed plan to kickoff and through D-Day |
 | [`plan/`](plan/) | Machine-readable labels, milestones and issues (prep + D-Day) |
 | [`dday-kit/`](dday-kit/) | Templates copied into the public build repo at kickoff |
 | [`scripts/`](scripts/) | `setup_prep_repo.sh`, `create_build_repo.sh`, `gh_bootstrap.py` |

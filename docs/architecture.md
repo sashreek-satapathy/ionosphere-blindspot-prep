@@ -43,6 +43,31 @@ def select_sites(model, candidates: pd.DataFrame, k: int, seed: int) -> pd.DataF
 
 **Run output** — `results/<run_id>/config.json`, `metrics.csv`, `selected_sites.csv`, `figures/`.
 
+## Tested environment (12 Dec, Sashreek's Mac: Apple M4, macOS)
+
+Python **3.11.14** — all installed from ready-made packages:
+
+| Package | Version | | Package | Version |
+|---|---|---|---|---|
+| numpy | 2.4.6 | | pyproj | 3.7.2 |
+| pandas | 3.1.2 | | plotly | 7.2.0 |
+| xarray | 2026.9.0 | | streamlit | 1.68.0 |
+| netCDF4 | 1.7.5.1.post1 | | matplotlib | 3.11.2 |
+| h5py | 3.16.0 | | ppigrf | 2.2.0 |
+| scipy | 1.17.1 | | geopandas | 1.2.1 |
+| scikit-learn | 1.9.1 | | apexpy | **fails to build: dropped** |
+
+- Python 3.15 is too new: apexpy fails there too, so use **3.11** for the project.
+- Timing at planned size (2,208-cell grid, ~1,000 observations): GPR fit 3.5 s, prediction 0.02 s, greedy k = 10 placement 14 s.
+- Each teammate: install the same list and add your OS and result below.
+
+| Member | OS | Python | All imports OK? |
+|---|---|---|---|
+| Sashreek | macOS (M4) | 3.11.14 | Yes (without apexpy) |
+| Logan | | | |
+| Prithwijit | | | |
+| Rudra | | | |
+
 ## Runbook
 - Environment: Python 3.11+, `requirements.txt` pinned at kickoff.
 - One command: `python run_experiment.py --config configs/default.yaml`
