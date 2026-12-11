@@ -1,6 +1,6 @@
 # Science brief — owner: Sashreek
 
-Status: **DRAFT v1 (11 Dec)** · Covers issues #12 #13 #14 #15. Items marked **[verify]** must be checked against a source or our own data before they are frozen.
+Status: **v2 (11 Dec)**: magnetic equator computed from IGRF, quiet day chosen from GFZ Kp, ROTI and drift values checked against literature. Covers issues #12 #13 #14 #15. Items still marked **[verify]** are checked on our own data in hour 1–2.
 
 ---
 
@@ -35,9 +35,9 @@ VTEC is the total number of free electrons in a 1 m² column from the ground to 
 
 | Field | Primary: **Brazilian / South American sector** | Fallback / story: **Indian sector** |
 |---|---|---|
-| Bounds (geographic) | lat −35° to +5°, lon −75° to −30° | lat 0° to +35°, lon 65° to 100° |
-| Magnetic equator | Crosses northern Brazil (near São Luís ~2.5°S in the east, dropping to ~10–12°S in the west) **[verify with IGRF]** | ~8–10°N over southern India **[verify with IGRF]** |
-| EIA crest | Southern crest ~15–25°S (São Paulo region) | Northern crest ~15–25°N (central/northern India, Bangladesh) |
+| Bounds (geographic) | lat −35° to **+12°**, lon −75° to −30° (north edge raised so the dip equator stays inside the box) | lat 0° to +35°, lon 65° to 100° |
+| Magnetic (dip) equator, IGRF, 27 Dec 2024, 350 km | Strongly tilted: **+8.9° at 30°W, +3.3° at 44°W, 0° at 50°W, −5.8° at 60°W, −10.9° at 75°W**. It now lies *north* of the geographic equator over NE Brazil | Almost flat: **~6.7–7.1°N** from 65°E to 100°E |
+| EIA crest (~15° from dip equator) | Southern crest roughly 10–25°S depending on longitude (SE Brazil, São Paulo region) | Northern crest ~20–25°N (central/northern India, Bangladesh) |
 | Station density | High: RBMC (~146) + other South American networks | Low in public archives — itself a blind spot |
 | Holdout experiment possible? | **Yes** — enough filled bins to hide some and still have truth | Weak — too few observations to validate |
 | Plasma-bubble season | Sep–Mar, strongest around Dec–Jan | Equinox months |
@@ -47,12 +47,17 @@ VTEC is the total number of free electrons in a 1 m² column from the ground to 
 **Why mention the Indian sector:** it is where our team lives, it sits under the northern EIA crest, and its public coverage is sparse. That makes it the motivating "real blind spot". We demonstrate and validate on Brazil, then *show* the blind-spot map for India as an application, without claiming validated accuracy there.
 
 ### Time window
-- **Primary:** one geomagnetically quiet day (daily Kp ≤ 2) in December 2024, near solar maximum. Pick it from the GFZ Kp index during the data rehearsal (#26). **[choose date]**
-- Analyse two slices: **~14:00 LT** (strong EIA, smooth large-scale structure) and **~21:00 LT** (post-sunset, plasma-bubble time).
+- **Primary: 27 Dec 2024.** Max 3-hourly Kp 1.3, Ap 2, and the day before was the quietest of the month (max Kp 0.3, Ap 1). F10.7 = 258.5 s.f.u., so solar activity is very high and the EIA should be strong. Source: GFZ Potsdam definitive Kp.
+- **Backup: 28 Dec 2024** (max Kp 1.3, Ap 3, F10.7 260.3). Other quiet days (max Kp ≤ 2): 4, 7, 11, 13, 25, 26, 29 Dec.
+- Avoid 17 Dec (max Kp 5.3, Ap 28) as a "quiet" case.
+- Analyse two slices (Brazil, LT ≈ UTC − 3 at 45°W):
+  - **14:00 LT = 27 Dec 17:00 UTC**: strong EIA, smooth large-scale structure.
+  - **21:00 LT = 28 Dec 00:00 UTC**: post-sunset, plasma-bubble time.
+- India illustration slice: 14:00 LT ≈ 27 Dec 08:40 UTC at 80°E.
 - **Optional stress test:** 10–11 May 2024 geomagnetic superstorm. Only if the quiet-day pipeline works first.
 
 ### Magnetic coordinates
-Use **apexpy** (Quasi-Dipole / Modified Apex, built on IGRF) for magnetic latitude, and draw the dip equator (inclination = 0) from IGRF for the chosen date. Document the package version.
+Draw the dip equator (inclination = 0) from IGRF for the chosen date at 350 km; the values above were computed with the `ppigrf` package (IGRF-14). For magnetic latitude of each cell use **apexpy** (Quasi-Dipole). Document both package versions. Note: geographic declination is about −21° over eastern Brazil and about −1° over India.
 
 ---
 
@@ -66,8 +71,8 @@ These are starting values. We re-estimate the spatial scales from the data (empi
 | VTEC, night | ~2–40 TECU | < 0 | Post-sunset depletions can drop several to tens of TECU locally |
 | Spatial correlation length (GPR length-scale bounds) | **200–2000 km**; shorter in latitude than longitude | fitted value at a bound | Low-latitude VTEC is anisotropic and non-stationary near the EIA. Use separate lat/lon length scales **[estimate from variogram]** |
 | Temporal scale, background | hours (EIA builds ~10–14 LT) | — | A 5-min slice can be treated as a snapshot |
-| Temporal scale, bubbles | minutes to tens of minutes per location | — | Bubbles drift eastward after sunset at roughly 100–150 m/s **[verify]** |
-| ROTI (if used) | quiet < ~0.25 TECU/min; irregular above ~0.5 TECU/min (commonly used threshold with 30 s data, 5-min window) **[verify in ROTI papers]** | negative | Sampling-rate dependent; not equal to S4 |
+| Bubble zonal drift (Brazil) | ~50–200 m/s eastward: ~200 m/s near the dip equator, ~50 m/s at low latitudes; ~150 m/s early in the night falling to ~60 m/s later (~10 m/s per hour) | westward drift | Can reverse westward during storms. Higher at solar maximum. A bubble crosses a 1° cell (~110 km) in roughly 10–30 min |
+| ROTI (if used) | < 0.25 TECU/min: no fluctuation · 0.25–0.5 weak · 0.5–1 moderate · ≥ 1 strong. **ROTI ≥ 0.25 TECU/min** is the common indicator of possible bubbles / spread-F | negative | Depends on sampling rate (30 s cannot see Fresnel-scale structure) and window; not equal to S4 |
 | Thin-shell height | 350–450 km | — | Fixed by the data product; state it |
 
 **Assumptions we make and say out loud**
@@ -119,6 +124,10 @@ They have the strongest TEC gradients (EIA) and most plasma bubbles, and many lo
 ---
 
 ## Sources
+- Magnetic equator: computed with IGRF via the `ppigrf` Python package (27 Dec 2024, 0 and 350 km).
+- Kp / Ap / F10.7: GFZ Potsdam, https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt (definitive values).
+- ROTI categories and the 0.25 TECU/min indicator: https://f1000research.com/articles/12-44 · https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2023.1125950/pdf
+- Bubble zonal drift over Brazil: https://frontiersin.org/articles/10.3389/fspas.2023.1252511/pdf · https://doaj.org/article/b76b5797ab7041b18b0d2cf103acb49f
 - Madrigal GNSS TEC product (1° × 1° bins, 5-min): https://www.haystack.mit.edu/geospace/geospace-projects/using-gnss-to-measure-ionospheric-tec · https://indico.ictp.it/event/9831/session/48/contribution/183/material/slides/2.pdf
 - RBMC (IBGE): https://www.ibge.gov.br/en/geosciences/geodetic-positioning/geodetic-networks/20079-brazilian-network-for-continuous-monitoring-gnss-systems.html
 - Anisotropic / non-stationary VTEC correlation in kriging: https://angeo.copernicus.org/articles/33/1071/2015/angeo-33-1071-2015.pdf

@@ -1,6 +1,6 @@
 # Rules compliance — what we may do before kickoff
 
-Source: the official page https://www.blindspothack.io/ (checked 11 Dec 2026). The full rules and judging guide are promised "before kickoff"; **re-check them as soon as they are published** and update this file.
+Source: the official page https://www.blindspothack.io/ (checked twice on 11 Dec 2026; full rules not yet published at the second check). Registration closed Wed 9 Dec, 23:59 AoE: confirm our team registration went through. The full rules and judging guide are promised "before kickoff"; **re-check them as soon as they are published** and update this file.
 
 ## What the page says
 
