@@ -1,0 +1,20 @@
+[
+  {"name": "epic",              "color": "5319e7", "description": "Groups the tasks of one workstream; checklist updates automatically"},
+  {"name": "owner:sashreek",    "color": "1d76db", "description": "Sashreek Satapathy — coordinator, physical modelling"},
+  {"name": "owner:logan",       "color": "0e8a16", "description": "Logan — statistics, uncertainty, optimizer"},
+  {"name": "owner:prithwijit",  "color": "d93f0b", "description": "Prithwijit — architecture, integration, submission"},
+  {"name": "owner:rudra",       "color": "fbca04", "description": "Rudra Jadhav — geospatial + UI"},
+  {"name": "owner:all",         "color": "bfdadc", "description": "Whole team"},
+  {"name": "area:coordination", "color": "c5def5", "description": "Planning, comms, rules, eligibility"},
+  {"name": "area:science",      "color": "c2e0c6", "description": "Ionospheric physics, observable, region"},
+  {"name": "area:method",       "color": "bfd4f2", "description": "Reconstruction, uncertainty, optimizer, evaluation"},
+  {"name": "area:data",         "color": "fef2c0", "description": "Data sources, ingestion, QA"},
+  {"name": "area:platform",     "color": "f9d0c4", "description": "Architecture, runner, environment, deployment"},
+  {"name": "area:ui",           "color": "fad8c7", "description": "Streamlit, maps, charts"},
+  {"name": "area:docs",         "color": "e4e669", "description": "README, write-ups, novelty log"},
+  {"name": "area:demo",         "color": "f7c6c7", "description": "Demo video, rehearsal, submission"},
+  {"name": "priority:high",     "color": "b60205", "description": "Blocks other work"},
+  {"name": "priority:medium",   "color": "fbca04", "description": "Needed for the MVP"},
+  {"name": "phrase-dependent",  "color": "000000", "description": "Final shape depends on the kickoff phrase"},
+  {"name": "blocked",           "color": "e11d21", "description": "Waiting on someone or something"}
+]

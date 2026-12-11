@@ -1,0 +1,9 @@
+{
+  "_comment": "Fill in GitHub usernames, then run: python3 scripts/gh_bootstrap.py --repo OWNER/REPO --plan plan/prep_issues.json --assign-only",
+  "members": {
+    "sashreek":   {"name": "Sashreek Satapathy", "github": "sashreek-satapathy", "role": "Coordinator · Physical modelling lead"},
+    "logan":      {"name": "Logan",              "github": "", "role": "Statistical modelling & optimization lead"},
+    "prithwijit": {"name": "Prithwijit",         "github": "", "role": "Technical lead & system integration"},
+    "rudra":      {"name": "Rudra Jadhav",       "github": "", "role": "Geospatial + UI developer"}
+  }
+}
