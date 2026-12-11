@@ -10,19 +10,19 @@
 ## Progress
 
 <!-- PROGRESS:START -->
-![progress](https://img.shields.io/badge/progress-10%25-red)
+![progress](https://img.shields.io/badge/progress-13%25-red)
 
-**Overall:** `██░░░░░░░░░░░░░░░░░░` **10%** — 3 of 31 tasks done
+**Overall:** `███░░░░░░░░░░░░░░░░░` **13%** — 4 of 31 tasks done
 
 | Milestone | Progress | Done |
 |---|---|---|
 | [P1 · Setup & access](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/1) | `░░░░░░░░░░░░` 0% | 0/3 |
-| [P2 · Specs & research](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/2) | `██░░░░░░░░░░` 14% | 3/21 |
+| [P2 · Specs & research](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/2) | `██░░░░░░░░░░` 19% | 4/21 |
 | [P3 · Kickoff ready](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/milestone/3) | `░░░░░░░░░░░░` 0% | 0/7 |
 
 | Owner | Progress | Done | Open tasks |
 |---|---|---|---|
-| Sashreek | `██░░░░░░░░░░` 18% | 3/17 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Asashreek) |
+| Sashreek | `███░░░░░░░░░` 24% | 4/17 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Asashreek) |
 | Logan | `░░░░░░░░░░░░` 0% | 0/13 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Alogan) |
 | Prithwijit | `░░░░░░░░░░░░` 0% | 0/12 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Aprithwijit) |
 | Rudra | `░░░░░░░░░░░░` 0% | 0/10 | [view](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues?q=is%3Aopen+label%3Aowner%3Arudra) |
@@ -30,7 +30,7 @@
 | Epic | Status |
 |---|---|
 | ⬜ [#1 EPIC · Setup & coordination](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/1) | 0/5 |
-| 🔄 [#2 EPIC · Science brief (Sashreek)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/2) | 3/5 |
+| 🔄 [#2 EPIC · Science brief (Sashreek)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/2) | 4/5 |
 | ⬜ [#3 EPIC · Method spec (Logan)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/3) | 0/6 |
 | ⬜ [#4 EPIC · Architecture & data (Prithwijit)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/4) | 0/6 |
 | ⬜ [#5 EPIC · UI & geospatial (Rudra)](https://github.com/sashreek-satapathy/ionosphere-blindspot-prep/issues/5) | 0/4 |
