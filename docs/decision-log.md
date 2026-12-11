@@ -5,8 +5,8 @@ Newest first. One row per frozen decision.
 | Date (UTC) | Decision | Options considered | Why | Owner |
 |---|---|---|---|---|
 | 2026-12-11 | Prep in a private repo; build in a fresh public repo after kickoff | Build everything early and declare it | Rules: only work done during the event is scored; hidden old code disqualifies | Sashreek |
-| | Region: | | | Sashreek |
-| | Observable: | | | Sashreek |
+| 2026-12-11 (proposed) | Region: Brazilian/South American sector for the benchmark; Indian sector as illustration only | Indian, SE Asian, Brazilian, East African sectors | Dense public network allows a real holdout test; straddles dip equator and southern EIA crest; Dec is plasma-bubble season | Sashreek |
+| 2026-12-11 (proposed) | Observable: VTEC from Madrigal 1°×1° 5-min binned TEC; ROTI optional | VTEC, ROTI | Binned (not interpolated) product gives an honest observability mask; no RINEX processing needed | Sashreek |
 | | Main model: | IDW, GPR, kriging | | Logan |
 | | Data source: | | | Prithwijit |
 | | UI stack: | Streamlit + Plotly | | Rudra |
