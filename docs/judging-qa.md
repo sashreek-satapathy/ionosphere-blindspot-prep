@@ -3,6 +3,10 @@
 Criteria (official page): **Importance** (matters most) · **Neglectedness** · **Build** · **Honesty**. Tiebreak: *would this exist if you hadn't built it?*
 Entries must answer, in this order: **Why does this matter? → Who else is working on it? → Why is 24 hours enough?**
 
+**Gate question, word for word (checked first; entries that fail it are not judged on the rest):** "Has this team made a defensible case that the problem matters? If their tool worked perfectly and were widely adopted, would the world be meaningfully better?" Our importance answer must name who is affected and what gets better, not only that maps have gaps.
+
+Zone fit: **Research infrastructure: shared benchmarks** (an open, repeatable holdout benchmark for receiver placement), or enter as a wildcard.
+
 | Question | Our answer (refine before kickoff) | Speaker |
 |---|---|---|
 | Why does this matter? | Ionospheric disturbances affect GNSS propagation; uneven low-latitude coverage hides where maps are unconstrained. We make that visible and measurable for a specific region/event. | Sashreek |

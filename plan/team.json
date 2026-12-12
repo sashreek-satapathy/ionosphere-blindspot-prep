@@ -9,19 +9,19 @@
     },
     "logan": {
       "name": "Logan",
-      "github": "",
+      "github": "logpin1233-alt",
       "role": "Statistical modelling & optimization lead",
       "location": "USA (time zone TBC)"
     },
     "prithwijit": {
       "name": "Prithwijit",
-      "github": "",
+      "github": "PrithwijitMallik",
       "role": "Technical lead & system integration",
       "location": "Bangladesh (BST, UTC+6)"
     },
     "rudra": {
       "name": "Rudra Jadhav",
-      "github": "",
+      "github": "pasterpo",
       "role": "Geospatial + UI developer",
       "location": "India (IST, UTC+5:30)"
     }
