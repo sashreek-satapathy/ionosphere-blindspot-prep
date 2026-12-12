@@ -1,12 +1,12 @@
 # Science brief — owner: Sashreek
 
-Status: **v2 (11 Dec)**: magnetic equator computed from IGRF, quiet day chosen from GFZ Kp, ROTI and drift values checked against literature. Covers issues #12 #13 #14 #15. Items still marked **[verify]** are checked on our own data in hour 1–2.
+Status: **v2 (11 Dec)**: magnetic equator computed from IGRF, quiet day chosen from GFZ Kp, ROTI and drift values checked against literature. Covers issues #12 #13 #14 #15. Items still marked **[verify]** are checked on our own data in hour 1–2. **12 Dec:** daytime and evening VTEC ranges checked on the Madrigal file for 27 Dec 2024 (see `docs/data-access.md`).
 
 ---
 
 ## 1. Observable (#13)
 
-**Decision (proposed): primary observable = VTEC (TECU), from a gridded, receiver-binned product.** ROTI is optional, only if we process station-level 30 s RINEX ourselves and have time.
+**Decision (proposed): primary observable = VTEC (TECU), from a gridded, receiver-binned product.** ROTI is optional. Madrigal publishes a daily ROTI file for the event day (`roti_362_2024.h5`, in TECU/s, so multiply by 60 for TECU/min), which means no RINEX processing is needed if we use it.
 
 | Field | Value |
 |---|---|
@@ -67,8 +67,8 @@ These are starting values. We re-estimate the spatial scales from the data (empi
 
 | Quantity | Plausible range | QA flag if | Notes |
 |---|---|---|---|
-| VTEC, daytime, low latitude, solar max | ~20–120 TECU; EIA crest can exceed 100 | < 0 or > 200 TECU | 2024–25 is near solar-cycle-25 maximum, so values are high **[verify on data]** |
-| VTEC, night | ~2–40 TECU | < 0 | Post-sunset depletions can drop several to tens of TECU locally |
+| VTEC, daytime, low latitude, solar max | ~20–120 TECU; EIA crest can exceed 100 | < 0 or > 200 TECU | 2024–25 is near solar-cycle-25 maximum, so values are high. **Checked 12 Dec:** 30–95 TECU in the Brazil box at 17:00 UTC 27 Dec 2024, median 65, and a fairly flat field (5–95% range 58–71) |
+| VTEC, night | ~2–40 TECU late at night; early evening (~21 LT) still up to ~120 TECU | < 0 | Post-sunset depletions can drop several to tens of TECU locally. **Checked 12 Dec** at 23:55 UTC: 0.3–121 TECU, median 33, a trough under 10 TECU along the dip equator and a southern crest of 70–90 TECU near 15–22°S |
 | Spatial correlation length (GPR length-scale bounds) | **200–2000 km**; shorter in latitude than longitude | fitted value at a bound | Low-latitude VTEC is anisotropic and non-stationary near the EIA. Use separate lat/lon length scales **[estimate from variogram]** |
 | Temporal scale, background | hours (EIA builds ~10–14 LT) | — | A 5-min slice can be treated as a snapshot |
 | Bubble zonal drift (Brazil) | ~50–200 m/s eastward: ~200 m/s near the dip equator, ~50 m/s at low latitudes; ~150 m/s early in the night falling to ~60 m/s later (~10 m/s per hour) | westward drift | Can reverse westward during storms. Higher at solar maximum. A bubble crosses a 1° cell (~110 km) in roughly 10–30 min |

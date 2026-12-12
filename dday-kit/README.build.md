@@ -45,6 +45,9 @@ streamlit run app.py                                    # opens the app
 
 | Dataset | Source / URL | Observable | Region | Time window | Real or synthetic |
 |---|---|---|---|---|---|
+| Madrigal GNSS TEC, binned 1° × 1° × 5 min (`gps241227g.002.hdf5`) | CEDAR Madrigal, MIT Haystack | VTEC (TECU) | Brazil, lat −35° to +12°, lon −75° to −30° | 27 Dec 2024, 17:00 and 23:55 UTC | Real |
+
+Data citation: Anthea Coster, MIT/Haystack Observatory. (2024) Data from the CEDAR Madrigal database. Available from https://w3id.org/cedar?experiment_list=experiments4/2024/gps/27dec24&file_list=gps241227g.002.hdf5
 
 ## Method
 
