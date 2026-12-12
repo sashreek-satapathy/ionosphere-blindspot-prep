@@ -160,10 +160,13 @@ def main():
             return existing[item["title"]]
         payload = {"title": item["title"], "body": body, "labels": item["labels"],
                    "milestone": mnum[item["milestone"]]}
+        # Assign separately: GitHub rejects the whole issue (HTTP 422) if any
+        # assignee has not accepted the collaborator invite yet.
+        r = api("POST", f"repos/{repo}/issues", payload)
         people = assignees_for(item["labels"], team)
         if people:
-            payload["assignees"] = people
-        r = api("POST", f"repos/{repo}/issues", payload)
+            api("POST", f"repos/{repo}/issues/{r['number']}/assignees",
+                {"assignees": people}, check=False)
         existing[item["title"]] = r
         print(f"  #{r['number']} {item['title']}")
         return r
