@@ -46,8 +46,18 @@ streamlit run app.py                                    # opens the app
 | Dataset | Source / URL | Observable | Region | Time window | Real or synthetic |
 |---|---|---|---|---|---|
 | Madrigal GNSS TEC, binned 1° × 1° × 5 min (`gps241227g.002.hdf5`) | CEDAR Madrigal, MIT Haystack | VTEC (TECU) | Brazil, lat −35° to +12°, lon −75° to −30° | 27 Dec 2024, 17:00 and 23:55 UTC | Real |
+| Madrigal receiver site list (`site_20241227.001.h5`) | CEDAR Madrigal, MIT Haystack | Receiver locations | Same box | 27 Dec 2024 | Real |
+| Madrigal ROTI (`roti_362_2024.h5`) | CEDAR Madrigal, MIT Haystack | ROTI (TECU/s, shown as TECU/min) | Same box | 27 Dec 2024 | Real |
 
 Data citation: Anthea Coster, MIT/Haystack Observatory. (2024) Data from the CEDAR Madrigal database. Available from https://w3id.org/cedar?experiment_list=experiments4/2024/gps/27dec24&file_list=gps241227g.002.hdf5
+
+The raw files (`gps241227g.002.hdf5`, `site_20241227.001.h5`, `roti_362_2024.h5`) were downloaded from Madrigal on 12 Dec 2026, before kickoff. They are public data, not code, and are not stored in this repository. Put them in `data/raw/` and check them with `shasum -a 256 data/raw/*`:
+
+| File | SHA-256 |
+|---|---|
+| `gps241227g.002.hdf5` | `7c2861bbd29517f1c0362b531fd57ff5588fa932043af5450d2a5cec76059b0b` |
+| `site_20241227.001.h5` | `7d400e981a474f16be54283804e35b241097fd9dfd4442b14517da7b5e778b27` |
+| `roti_362_2024.h5` | `8e209f5ab343faa7be42cabd58c35f44294309bedb660fcbab361f3b6ba5d03a` |
 
 ## Method
 

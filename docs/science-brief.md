@@ -72,7 +72,7 @@ These are starting values. We re-estimate the spatial scales from the data (empi
 | Spatial correlation length (GPR length-scale bounds) | **200–2000 km**; shorter in latitude than longitude | fitted value at a bound | Low-latitude VTEC is anisotropic and non-stationary near the EIA. Use separate lat/lon length scales **[estimate from variogram]** |
 | Temporal scale, background | hours (EIA builds ~10–14 LT) | — | A 5-min slice can be treated as a snapshot |
 | Bubble zonal drift (Brazil) | ~50–200 m/s eastward: ~200 m/s near the dip equator, ~50 m/s at low latitudes; ~150 m/s early in the night falling to ~60 m/s later (~10 m/s per hour) | westward drift | Can reverse westward during storms. Higher at solar maximum. A bubble crosses a 1° cell (~110 km) in roughly 10–30 min |
-| ROTI (if used) | < 0.25 TECU/min: no fluctuation · 0.25–0.5 weak · 0.5–1 moderate · ≥ 1 strong. **ROTI ≥ 0.25 TECU/min** is the common indicator of possible bubbles / spread-F | negative | Depends on sampling rate (30 s cannot see Fresnel-scale structure) and window; not equal to S4 |
+| ROTI (if used) | < 0.25 TECU/min: no fluctuation · 0.25–0.5 weak · 0.5–1 moderate · ≥ 1 strong. **ROTI ≥ 0.25 TECU/min** is the common indicator of possible bubbles / spread-F | negative | Depends on sampling rate (30 s cannot see Fresnel-scale structure) and window; not equal to S4. **Checked 12 Dec** on Madrigal's ROTI file: Brazil daytime 2–6% of points ≥ 0.25 TECU/min, 23 UTC 43%, so the showcase evening has real irregularities. Values above ~10 TECU/min look like cycle slips |
 | Thin-shell height | 350–450 km | — | Fixed by the data product; state it |
 
 **Assumptions we make and say out loud**
